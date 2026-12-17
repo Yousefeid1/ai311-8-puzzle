@@ -1,0 +1,5 @@
+# No third-party packages are needed: the project uses the Python standard
+# library only (heapq, collections, random, time, queue, threading, tkinter).
+# tkinter ships with Python on Windows and macOS; on Linux install it with
+#   sudo apt install python3-tk
+# Python 3.8 or newer.
